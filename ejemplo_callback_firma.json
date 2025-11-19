@@ -1,0 +1,25 @@
+{
+  "event_id": "evt_k1j2h3g4f5",
+  "event_type": "signature_request.signed",
+  "event_timestamp": "2023-11-21T18:45:00Z",
+  "data": {
+    "signature_request": {
+      "id": "req_abc123xyz",
+      "status": "completed",
+      "document": {
+        "id": "doc_456def",
+        "name": "Acuerdo de Nivel de Servicio.pdf",
+        "download_url": "https://api.serviciodefirma.com/v2/documents/doc_456def/download"
+      }
+    },
+    "signer": {
+      "id": "signer_789ghi",
+      "name": "Ana García",
+      "email": "ana.garcia@cliente.com"
+    },
+    "metadata": {
+      "user_id": "u_112233",
+      "order_id": "ORD-2023-987"
+    }
+  }
+}
